@@ -1,0 +1,1 @@
+Noodles is an experimental bidirectional web-framework build on top of Rack! When said bidirectional, it has the possibility to handle requests via the WebSocket protocol. It is built on top of Rack and Websocket-Rack and has a Rails look and feeling, although written in a little bit than 1500 lines of code.
