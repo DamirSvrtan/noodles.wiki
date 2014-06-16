@@ -1,5 +1,4 @@
-Setting cookies in Noodles is more native than setting them in Rails.
-Rails has a method that handles cookie setting and deletion under the hood, but Noodles rather sets them natively in the response object (one of the reasons why Noodles is more native, separating the response from the request logic).
+Unlike Rails, Noodles doesn't have a method that handles cookie setting and deletion under the hood, but Noodles rather sets them natively in the response object (separating the response from the request logic).
 
 Cookies are only accessible in HTTP controllers, within the response object. The response object is an instance of the Rack::Request class, containing by default the status code of <code>200</code> and setting the <code>Content-Type</code> header to <code>'text/html'</code>.
 
