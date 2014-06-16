@@ -7,7 +7,7 @@ Example of a **secrets.yml** file:
 ```yaml
 development:
   session_secret: 'abc123sada3a3874rt4t634stAD34u8'
-  github_id: <%= ENV['NOODLE_GITHUB_ID'] %>
+  github_id: "gyr19Fea5f3CK9e15c78b4c44234s6Efb7009b6"
   github_secret: <%= ENV['NOODLE_GITHUB_SECRET'] %>
 test:
   session_secret: 'abc123sada3a3874rt4t634stAD34u8'
