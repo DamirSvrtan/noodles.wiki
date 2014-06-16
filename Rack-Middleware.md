@@ -18,13 +18,13 @@ Example usage:
 use Rack::Session::Cookie, secret: Noodles.secrets.session_secret
 ```
 
-### Rack::ShowExceptions
+### BetterErrors::Middleware
 
-The ShowExceptions middleware is used to show the stacktrace of the application, instead of the standard plain page with the error message 'Server exception'.
+The BetterErrors middleware is used to show the stacktrace of the application, instead of the standard plain page with the error message 'Server exception'.
 
 This should be used only in the development environment, so the best practice would be to leave it as:
 ```ruby
-use Rack::ShowExceptions if Noodles.env.development?
+use BetterErrors::Middleware if Noodles.env.development?
 ```
 
 ### Rack::CommonLogger
