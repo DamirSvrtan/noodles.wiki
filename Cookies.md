@@ -2,6 +2,15 @@ Unlike Rails, Noodles doesn't have a method that handles cookie setting and dele
 
 Cookies are only accessible in HTTP controllers, within the response object. The response object is an instance of the Rack::Request class, containing by default the status code of <code>200</code> and setting the <code>Content-Type</code> header to <code>'text/html'</code>.
 
+### Viewing cookies
+
+Cookies can be viewed on the request objects, and it only shows cookies that were sent in the requests, not the ones set in somewhere previously in the application. They are retrieved in a hash, the key being the name of the cookie, and value representing the value of the cookie.
+
+```ruby
+request.cookies
+```
+
+
 ### Setting cookies
 Cookies can be set by calling the <code>set_cookie()</code> method on the response object, with multiple options. The <code>set_cookie()</code> can accept two types of parameters.
 
