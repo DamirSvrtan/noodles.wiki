@@ -36,12 +36,34 @@ The <code>redirect</code> method is aliased also with <code>redirect_to</code>
 ### Render
 Noodles doesn't use a <code>render()</code> per se, but uses several methods that determinate the response. Noodles can hand out response bodies as plain HTML, JSON, text or use one of Rubies templating engines to handle interpolation of variables and methods in HTML.
 
-Examples of usage:
+#### Render plain text:
 ```ruby
-html 'index.html'
-json {key: value}
 text 'This is just plain text'
-erb 'path_to_a_erb_view'
-haml 'path_to_a_haml_view'
-slim 'path_to_a_slim_view'
 ```
+
+This will send out a rack 'plain/text' response with the body you passed as a first argument.
+
+#### Render a json response:
+
+```ruby
+json({ user_id: 1, role: 'admin' })
+```
+
+The JSON response can either be a Hash or an Array. They can be stringified by calling the <code>to_json()</code> method, but if not, Noodles will handle it out itself.
+
+#### Render a HTML response:
+
+There are four ways to render an HTML response: sending an plain html file, or using one of the templating languages that Noodles provides: :erb, :slim or :haml.
+
+In all four cases, the files must reside in the 'templates' folder, inside of a folder with a lowercase name of the prefix of the controller. E.g. if there is a controller named <code>ChatController</code>, template files must be inside of the <code>app/templates/chat/</code> folder.
+
+Each of the four ways have their own rendering methods:
+
+```ruby
+html 'index'
+erb 'index'
+haml 'index'
+slim 'index'
+```
+
+**Notice:** The convention is to name files with just one extension, e.g. a index file written in slim for a ChatController should be named <code>index.slim</code> and should reside in <code>app/templates/chat</code> folder.
