@@ -55,5 +55,5 @@ h1 Chat Room Show Page
   = user.name
 ```
 
-**Explanation: **Basically what Noodles does, is takes all the instance variables from the ChatController instance and creates a new ChatView instance, assigning all those instance variables to it.
+**Explanation:** Basically what Noodles does, is takes all the instance variables from the ChatController instance and creates a new ChatView instance, assigning all those instance variables to it.
 Having all the methods defined in the ChatView, it can access both methods defined in the view itself, and has access to all instance variables from the ChatController instance.
