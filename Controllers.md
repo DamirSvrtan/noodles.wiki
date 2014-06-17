@@ -61,8 +61,14 @@ Each of the four ways have their own rendering methods:
 
 ```ruby
 html 'index'
+```
+```ruby
 erb 'index'
+```
+```ruby
 haml 'index'
+```
+```ruby
 slim 'index'
 ```
 
