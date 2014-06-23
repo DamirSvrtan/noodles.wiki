@@ -21,7 +21,7 @@
 "HTTP_ACCEPT_ENCODING"=>"gzip,deflate,sdch",
 "HTTP_ACCEPT_LANGUAGE"=>"en-US,en;q=0.8,de;q=0.6,hr;q=0.4,sl;q=0.2",
 "HTTP_COOKIE"=> 
-"provider=github; rack.session=BAh7B0kiD3Nlc3Npb25faWQGOgZ;
+"provider=github; rack.session=BAh7B0kiD3Nlc3Npb25faWQGOgZ;"
 "GATEWAY_INTERFACE"=>"CGI/1.2",
 "SERVER_PORT"=>"9000",
 "QUERY_STRING"=>"",
