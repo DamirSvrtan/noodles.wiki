@@ -28,3 +28,17 @@
 "SERVER_PROTOCOL"=>"HTTP/1.1",
 "rack.url_scheme"=>"http"
 ```
+
+```ruby
+[200, {'Content-Type' => 'text/html'}, ["<h1>Index Page</h1>"]]
+```
+
+```ruby
+require 'rack'
+class App
+  def call(env)
+    [200, {'Content-Type' => 'text/html'}, ["<h1>A Rack Application</h1>"]]
+  end
+end
+run App.new
+```
