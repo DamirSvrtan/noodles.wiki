@@ -9,7 +9,7 @@ The encryption key is passed as an second argument to the <code>use</code> metho
 Example usage:
 
 ```ruby
-use Rack::Session::Cookie, secret: 'ZZddsad88qj3d88r3jra8r3ka3t4t42145235dssa2'
+use Rack::Session::Cookie, secret: 'ZZddsad88qj3d88r3jra8r3ka3t4t5235dssa2'
 ```
 
 The recommended way would be to put the key in the <code>secrets.yml</code> file under the <code>/config</code> folder inside of the application root folder. 
