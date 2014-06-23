@@ -17,7 +17,7 @@
 "HTTP_ACCEPT"=>
 "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
 "HTTP_USER_AGENT"=>
-"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_4),
+"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_4)",
 "HTTP_ACCEPT_ENCODING"=>"gzip,deflate,sdch",
 "HTTP_ACCEPT_LANGUAGE"=>"en-US,en;q=0.8,de;q=0.6,hr;q=0.4,sl;q=0.2",
 "HTTP_COOKIE"=> 
