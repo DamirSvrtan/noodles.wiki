@@ -54,5 +54,5 @@ Rack Static middleware is used for intercepting requests with a given path to ha
 Example usage:
 
 ```ruby
-use Rack::Static, urls: ["/css", "/images", "/js", "/favicon.ico"], root: "public"
+use Rack::Static, urls: ["/css", "/images", "/js"], root: "public"
 ```
