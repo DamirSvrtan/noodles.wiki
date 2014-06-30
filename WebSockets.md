@@ -16,14 +16,6 @@ websocket.onopen = function(){
 websocket.onmessage = function(msg){
  console.log("Got a message from the server: " + msg);
 }
-
-websocket.onclose = function(){
- console.log("Disconnected from the server");
-}
-
-websocket.onerror = function(e){
- console.log("Error on the server");
-}
 ```
 
 Since the request path of the client initiated connection is <code>/chat</code>, there should be a <code>ChatHandler</code> on the server side:
