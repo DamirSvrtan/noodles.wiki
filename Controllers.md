@@ -6,12 +6,10 @@ All controllers must inherit or at least have the <code>Noodles::Http::Controlle
 
 ```ruby
 class ChatController < Noodles::Http::Controller
-
   def index
     @users = User.all
     html :index
   end
-
 end
 ```
 
