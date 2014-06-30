@@ -11,6 +11,7 @@ class ChatController < Noodles::Http::Controller
     @users = User.all
     html :index
   end
+
 end
 ```
 
