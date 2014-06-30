@@ -1,8 +1,8 @@
 ```ruby
 def index
   response.headers['Content-Type'] = 'text/event-stream'
-  deck.on_slide_change do |slide|
-    response.stream.write(sse({slide: slide}, {event: 'slide'}))
+  User.before_create do |user|
+    response.stream.write(sse({user: user}, {event: 'new_user'}))
   end
 rescue IOError
   # Client Disconnected
