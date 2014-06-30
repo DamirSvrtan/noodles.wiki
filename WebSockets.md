@@ -22,7 +22,6 @@ Since the request path of the client initiated connection is <code>/chat</code>,
 
 ```ruby
 class ChatHandler < Noodles::Websocket::Handler
-
   def on_open env
     puts "Client connected"
   end
