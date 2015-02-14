@@ -34,4 +34,3 @@ noodles console
 ```
 
 Noodles comes with a built in console for running application code in the terminal. Instead of IRB, it uses the powerful PRY command line behind the curtains and loads all the files required inside of the <code>config/init.rb</code> file. Since it uses PRY, there is the ability to do everything in the console as it would be when using regular PRY, such as browsing through various classes and looking at the source code as well as the documentation.
-
